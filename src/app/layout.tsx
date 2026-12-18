@@ -3,7 +3,8 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Master.um",
-  description: "Rede social comunitária"
+  description: "Rede social comunitária",
+  icons: { icon: "/master-logo.gif" }
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
