@@ -3,12 +3,12 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main className="landing">
-      <nav><b>MASTER<span>.UM</span></b><div><Link href="/login">Entrar</Link><Link href="/signup" className="cta">Criar conta</Link></div></nav>
+      <nav><b>MASTER<span>.UM</span></b><div><Link href="/feed">Explorar</Link><Link href="/login">Entrar</Link><Link href="/signup" className="cta">Criar conta</Link></div></nav>
       <section>
         <p className="eyebrow">COMUNIDADE · CONVERSA · MEMÓRIA</p>
         <h1>O lugar para suas ideias encontrarem <em>pessoas.</em></h1>
         <p>Publique, participe de conversas e construa comunidades em um ambiente simples e moderado.</p>
-        <Link href="/signup" className="cta">Criar sua conta</Link>
+        <div style={{display:"flex",gap:"1rem",flexWrap:"wrap"}}><Link href="/feed" className="cta">Explorar publicações</Link><Link href="/signup" className="cta">Criar sua conta</Link></div>
       </section>
       <style>{`
         .landing{min-height:100vh;background:radial-gradient(circle at 75% 20%,#1c2940 0,transparent 32%),var(--bg)}
